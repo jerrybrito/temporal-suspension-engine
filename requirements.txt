@@ -1,0 +1,2 @@
+# Requires: impossible-waiting
+# (Not available on PyPI)
